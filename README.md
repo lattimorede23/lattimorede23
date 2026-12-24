@@ -15,7 +15,7 @@ My interests lie at the intersection of security, technology, and business. With
 
 <p align="center">
 <a href="https://github.com/lattimorede23/entra-id-zero-trust-iam-lab"><img width="48%" src="assets/arcade-project-entra.svg" alt="Entra ID Zero Trust — 9 identities / 3 groups; RBAC · PIM · Conditional Access design" /></a>
-<a href="https://github.com/lattimorede23/nist-rmf-authorization-package"><img width="48%" src="assets/arcade-project-rmf.svg" alt="NIST RMF Package — 20 documented controls; SSP · SCA · POA&amp;M · 7 open findings" /></a>
+<a href="https://github.com/lattimorede23/nist-rmf-authorization-package"><img width="48%" src="assets/arcade-project-rmf.svg" alt="NIST RMF Package — 21 documented controls; SSP · SCA · POA&amp;M · 7 open findings" /></a>
 </p>
 <p align="center">
 <a href="https://github.com/lattimorede23/SOC-2-Type-II-Readiness-Assessment-"><img width="48%" src="assets/arcade-project-soc2.svg" alt="SOC 2 Type II Readiness — 20 controls / 18 gaps; Gap analysis · Executive risk reporting" /></a>
