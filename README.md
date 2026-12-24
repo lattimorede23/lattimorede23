@@ -36,9 +36,9 @@ Information security student at **Shawnee State University**, pursuing a B.S. in
 
 ## Contribution Activity
 
-<img src="assets/contribution-snake.svg" width="100%" alt="Animated snake traversing a snapshot of 49 public contributions from December 2025 to December 23, 2026 before the profile redesign" />
+<img src="assets/pacman-contribution-graph.svg" width="100%" alt="Pac-Man arcade contribution graph generated from Derrick Lattimore’s public GitHub contributions" />
 
-*Preview uses a public contribution snapshot. [Live GitHub activity](https://github.com/lattimorede23).*
+*Generated from my public GitHub contributions using [abozanona/pacman-contribution-graph](https://github.com/abozanona/pacman-contribution-graph). Preview snapshot; [live GitHub activity](https://github.com/lattimorede23).*
 
 ## Connect
 
