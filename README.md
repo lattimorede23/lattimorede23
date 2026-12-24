@@ -35,7 +35,7 @@ My interests lie at the intersection of security, technology, and business. With
 
 ## GitHub Activity
 
-<img src="assets/arcade-scoreboard.svg" width="100%" alt="54 public contributions, 11 active days, 13 contributions on best day, 3 day longest streak" />
+<img src="assets/arcade-scoreboard.svg" width="100%" alt="77 public contributions, 11 active days, 27 contributions on best day, 3 day longest streak" />
 
 ## Connect
 
