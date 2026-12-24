@@ -35,7 +35,7 @@ Information security student at **Shawnee State University**, pursuing a B.S. in
 
 ## GitHub Activity
 
-<img src="assets/arcade-scoreboard.svg" width="100%" alt="90 public contributions, 19 active days, 13 contributions on best day, 3 day longest streak" />
+<img src="assets/arcade-scoreboard.svg" width="100%" alt="54 public contributions, 11 active days, 13 contributions on best day, 3 day longest streak" />
 
 ## Connect
 
@@ -45,4 +45,4 @@ Interested in IAM, GRC, federal cybersecurity and defense contracting. Open to i
 
 *Projects are independent lab and simulated assessment exercises, not production systems or actual authorizations.*
 
-*Arcade header generated with the Pacman template by [README Templates](https://github.com/Dr-At0mic/README-Templates), using my public contribution activity as of December 23, 2026. Updated daily; [live activity](https://github.com/lattimorede23).*
+*Arcade header generated with the Pacman template by [README Templates](https://github.com/Dr-At0mic/README-Templates), using my public contribution activity as of December 24, 2026. Updated daily; [live activity](https://github.com/lattimorede23).*
