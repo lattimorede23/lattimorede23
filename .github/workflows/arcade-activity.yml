@@ -1,0 +1,41 @@
+name: Refresh arcade activity
+
+on:
+  schedule:
+    - cron: '13 8 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/arcade-activity.yml'
+      - 'scripts/arcade/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-arcade-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Test calendar parsing and animation
+        run: node --test scripts/arcade/update.test.mjs
+      - name: Generate artwork from public GitHub activity
+        run: node scripts/arcade/update.mjs
+      - name: Commit verified updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- README.md assets/pacman-hero-clean.svg assets/arcade-scoreboard.svg
+          if git diff --cached --quiet; then
+            echo "Activity artwork is already up to date."
+            exit 0
+          fi
+          git commit -m "Refresh public GitHub activity artwork"
+          git push origin HEAD:main

@@ -1,35 +1,48 @@
-# Derrick Lattimore
+<p align="center"><img src="assets/pacman-hero-clean.svg" alt="Derrick Lattimore | Information security, GRC and IAM | Animated arcade contribution maze generated from public GitHub activity" width="100%" /></p>
 
-**Information Security | Governance, Risk, and Compliance (GRC) | Identity and Access Management (IAM)**
 
-I am pursuing a B.S. in Information Security with a minor in Business Administration at Shawnee State University. My portfolio demonstrates applied security work across identity governance, risk assessment, security compliance, system hardening, and automation.
+<p align="center">
+  <a href="https://www.linkedin.com/in/lattimorede">LinkedIn</a> · <a href="#selected-projects">Projects</a> · <a href="#technical-toolkit">Technical Toolkit</a> · <a href="#languages--development">Development</a>
+</p>
+
+Information security student at **Shawnee State University**, pursuing a B.S. in Information Security with a minor in Business Administration. My focus is Governance, Risk, and Compliance (GRC), Identity and Access Management (IAM), and applied security automation.
 
 ## Certifications
 
-- CompTIA Security+
-- CompTIA Server+
-- Microsoft Certified: Identity and Access Administrator Associate (SC-300)
+<img src="assets/arcade-certifications.svg" width="100%" alt="CompTIA Security+, CompTIA Server+, and Microsoft Certified Identity and Access Administrator Associate (SC-300)" />
 
 ## Selected Projects
 
-| Project | Scope and deliverables |
-| --- | --- |
-| [Microsoft Entra ID Zero Trust IAM Lab](https://github.com/lattimorede23/entra-id-zero-trust-iam-lab) | Identity provisioning for 9 users and 3 groups, RBAC, PIM with 2-hour activation, Conditional Access design, and NIST SP 800-53 control mapping. |
-| [NIST RMF Authorization Package](https://github.com/lattimorede23/nist-rmf-authorization-package) | Simulated federal system authorization package with an SSP, security control assessment, and POA&M. Documents 20 controls and 7 open findings. |
-| [SOC 2 Type II Readiness Assessment](https://github.com/lattimorede23/SOC-2-Type-II-Readiness-Assessment-) | Simulated SaaS readiness assessment covering 20 control narratives, 18 documented gaps, and an executive risk summary. |
-| [Windows 11 STIG Hardening Lab](https://github.com/lattimorede23/windows11-stig-hardening-lab) | Manual assessment of 10 selected DISA STIG controls, remediation evidence, and documented residual findings. |
-| [STIG PowerShell Remediation](https://github.com/lattimorede23/stig-powershell-remediation) | PowerShell automation for selected Windows 11 STIG checks and remediation, with before and after CSV reporting. |
+<p align="center">
+<a href="https://github.com/lattimorede23/entra-id-zero-trust-iam-lab"><img width="48%" src="assets/arcade-project-entra.svg" alt="Entra ID Zero Trust — 9 identities / 3 groups; RBAC · PIM · Conditional Access design" /></a>
+<a href="https://github.com/lattimorede23/nist-rmf-authorization-package"><img width="48%" src="assets/arcade-project-rmf.svg" alt="NIST RMF Package — 20 documented controls; SSP · SCA · POA&amp;M · 7 open findings" /></a>
+</p>
+<p align="center">
+<a href="https://github.com/lattimorede23/SOC-2-Type-II-Readiness-Assessment-"><img width="48%" src="assets/arcade-project-soc2.svg" alt="SOC 2 Type II Readiness — 20 controls / 18 gaps; Gap analysis · Executive risk reporting" /></a>
+<a href="https://github.com/lattimorede23/windows11-stig-hardening-lab"><img width="48%" src="assets/arcade-project-stig.svg" alt="Windows 11 STIG Lab — 10 controls assessed; DISA STIG · Remediation evidence" /></a>
+</p>
+<p align="center">
+<a href="https://github.com/lattimorede23/stig-powershell-remediation"><img width="48%" src="assets/arcade-project-powershell.svg" alt="PowerShell STIG Remediation — Automated control checks; Windows configuration · CSV reporting" /></a>
+</p>
 
-## Technical Focus
+## Technical Toolkit
 
-- **Identity and access:** Microsoft Entra ID, Microsoft Graph, RBAC, Conditional Access, PIM, MFA, Zero Trust
-- **Governance and compliance:** NIST RMF, NIST SP 800-53, SOC 2, DISA STIG, control assessment, POA&M
-- **Security operations and automation:** Windows and Linux administration, vulnerability management, system hardening, PowerShell
+<img src="assets/arcade-toolkit.svg" width="100%" alt="Microsoft Entra ID, Microsoft Graph, RBAC, PIM, NIST RMF, NIST 800-53, SOC 2, DISA STIG, PowerShell, Python, Windows and Linux" />
+
+## Languages & Development
+
+<img src="assets/arcade-development.svg" width="100%" alt="Programming languages: PowerShell, Python, TypeScript, JavaScript and SQL. Development tools: Node.js, Next.js, Git and GitHub, PostgreSQL and Supabase." />
+
+## GitHub Activity
+
+<img src="assets/arcade-scoreboard.svg" width="100%" alt="90 public contributions, 19 active days, 13 contributions on best day, 3 day longest streak" />
 
 ## Connect
 
-Interested in GRC, IAM, and federal and defense cybersecurity opportunities.
+Interested in IAM, GRC, federal cybersecurity and defense contracting. Open to internship and early career opportunities.
 
-[LinkedIn](https://www.linkedin.com/in/lattimorede)
+[Connect on LinkedIn](https://www.linkedin.com/in/lattimorede)
 
-*Portfolio projects are independent lab and simulated assessment exercises and do not represent production systems or actual authorizations.*
+*Projects are independent lab and simulated assessment exercises, not production systems or actual authorizations.*
+
+*Arcade header generated with the Pacman template by [README Templates](https://github.com/Dr-At0mic/README-Templates), using my public contribution activity as of December 23, 2026. Updated daily; [live activity](https://github.com/lattimorede23).*
