@@ -3,7 +3,7 @@
 <p align="center"><img src="assets/terminal-intro.svg" alt="Building secure identities, assessing risk and automating controls" width="100%" /></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/lattimorede">LinkedIn</a> · <a href="#selected-projects">Projects</a> · <a href="#technical-toolkit">Technical Toolkit</a>
+  <a href="https://www.linkedin.com/in/lattimorede">LinkedIn</a> · <a href="#selected-projects">Projects</a> · <a href="#technical-toolkit">Technical Toolkit</a> · <a href="#languages--development">Development</a>
 </p>
 
 Information security student at **Shawnee State University**, pursuing a B.S. in Information Security with a minor in Business Administration. My focus is Governance, Risk, and Compliance (GRC), Identity and Access Management (IAM), and applied security automation.
@@ -29,6 +29,10 @@ Information security student at **Shawnee State University**, pursuing a B.S. in
 ## Technical Toolkit
 
 <img src="assets/technical-toolkit.svg" width="100%" alt="Microsoft Entra ID, Microsoft Graph, RBAC, PIM, NIST RMF, NIST 800-53, SOC 2, DISA STIG, PowerShell, Python, Windows and Linux" />
+
+## Languages & Development
+
+<img src="assets/development-stack.svg" width="100%" alt="Programming languages: PowerShell, Python, TypeScript, JavaScript and SQL. Development tools: Node.js, Next.js, Git and GitHub, PostgreSQL and Supabase." />
 
 ## Contribution Activity
 
