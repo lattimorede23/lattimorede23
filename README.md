@@ -1,6 +1,5 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pacman-hero-dark.svg"><img src="assets/pacman-hero-light.svg" alt="Derrick Lattimore | Information security, GRC and IAM | Animated arcade contribution maze generated from public GitHub activity" width="100%" /></picture></p>
+<p align="center"><img src="assets/pacman-hero-dark.svg" alt="Derrick Lattimore | Information security, GRC and IAM | Animated arcade contribution maze generated from public GitHub activity" width="100%" /></p>
 
-<p align="center"><img src="assets/terminal-intro.svg" alt="Building secure identities, assessing risk and automating controls" width="100%" /></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lattimorede">LinkedIn</a> · <a href="#selected-projects">Projects</a> · <a href="#technical-toolkit">Technical Toolkit</a> · <a href="#languages--development">Development</a>
@@ -10,29 +9,33 @@ Information security student at **Shawnee State University**, pursuing a B.S. in
 
 ## Certifications
 
-<img src="assets/certifications.svg" width="100%" alt="CompTIA Security+, CompTIA Server+, and Microsoft Certified Identity and Access Administrator Associate (SC-300)" />
+<img src="assets/arcade-certifications.svg" width="100%" alt="CompTIA Security+, CompTIA Server+, and Microsoft Certified Identity and Access Administrator Associate (SC-300)" />
 
 ## Selected Projects
 
 <p align="center">
-<a href="https://github.com/lattimorede23/entra-id-zero-trust-iam-lab"><img width="48%" src="assets/project-entra.svg" alt="Entra ID Zero Trust — 9 identities / 3 groups; RBAC · PIM · Conditional Access design" /></a>
-<a href="https://github.com/lattimorede23/nist-rmf-authorization-package"><img width="48%" src="assets/project-rmf.svg" alt="NIST RMF Package — 20 documented controls; SSP · SCA · POA&amp;M · 7 open findings" /></a>
+<a href="https://github.com/lattimorede23/entra-id-zero-trust-iam-lab"><img width="48%" src="assets/arcade-project-entra.svg" alt="Entra ID Zero Trust — 9 identities / 3 groups; RBAC · PIM · Conditional Access design" /></a>
+<a href="https://github.com/lattimorede23/nist-rmf-authorization-package"><img width="48%" src="assets/arcade-project-rmf.svg" alt="NIST RMF Package — 20 documented controls; SSP · SCA · POA&amp;M · 7 open findings" /></a>
 </p>
 <p align="center">
-<a href="https://github.com/lattimorede23/SOC-2-Type-II-Readiness-Assessment-"><img width="48%" src="assets/project-soc2.svg" alt="SOC 2 Type II Readiness — 20 controls / 18 gaps; Gap analysis · Executive risk reporting" /></a>
-<a href="https://github.com/lattimorede23/windows11-stig-hardening-lab"><img width="48%" src="assets/project-stig.svg" alt="Windows 11 STIG Lab — 10 controls assessed; DISA STIG · Remediation evidence" /></a>
+<a href="https://github.com/lattimorede23/SOC-2-Type-II-Readiness-Assessment-"><img width="48%" src="assets/arcade-project-soc2.svg" alt="SOC 2 Type II Readiness — 20 controls / 18 gaps; Gap analysis · Executive risk reporting" /></a>
+<a href="https://github.com/lattimorede23/windows11-stig-hardening-lab"><img width="48%" src="assets/arcade-project-stig.svg" alt="Windows 11 STIG Lab — 10 controls assessed; DISA STIG · Remediation evidence" /></a>
 </p>
 <p align="center">
-<a href="https://github.com/lattimorede23/stig-powershell-remediation"><img width="48%" src="assets/project-powershell.svg" alt="PowerShell STIG Remediation — Automated control checks; Windows configuration · CSV reporting" /></a>
+<a href="https://github.com/lattimorede23/stig-powershell-remediation"><img width="48%" src="assets/arcade-project-powershell.svg" alt="PowerShell STIG Remediation — Automated control checks; Windows configuration · CSV reporting" /></a>
 </p>
 
 ## Technical Toolkit
 
-<img src="assets/technical-toolkit.svg" width="100%" alt="Microsoft Entra ID, Microsoft Graph, RBAC, PIM, NIST RMF, NIST 800-53, SOC 2, DISA STIG, PowerShell, Python, Windows and Linux" />
+<img src="assets/arcade-toolkit.svg" width="100%" alt="Microsoft Entra ID, Microsoft Graph, RBAC, PIM, NIST RMF, NIST 800-53, SOC 2, DISA STIG, PowerShell, Python, Windows and Linux" />
 
 ## Languages & Development
 
-<img src="assets/development-stack.svg" width="100%" alt="Programming languages: PowerShell, Python, TypeScript, JavaScript and SQL. Development tools: Node.js, Next.js, Git and GitHub, PostgreSQL and Supabase." />
+<img src="assets/arcade-development.svg" width="100%" alt="Programming languages: PowerShell, Python, TypeScript, JavaScript and SQL. Development tools: Node.js, Next.js, Git and GitHub, PostgreSQL and Supabase." />
+
+## GitHub Activity
+
+<img src="assets/arcade-scoreboard.svg" width="100%" alt="90 public contributions, 19 active days, 13 contributions on best day, 3 day longest streak" />
 
 ## Connect
 
