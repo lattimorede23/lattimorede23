@@ -5,7 +5,7 @@
   <a href="https://www.linkedin.com/in/lattimorede">LinkedIn</a> · <a href="#selected-projects">Projects</a> · <a href="#technical-toolkit">Technical Toolkit</a> · <a href="#languages--development">Development</a>
 </p>
 
-Information security student at **Shawnee State University**, pursuing a B.S. in Information Security with a minor in Business Administration. My focus is Governance, Risk, and Compliance (GRC), Identity and Access Management (IAM), and applied security automation.
+My interests lie at the intersection of security, technology, and business. With a focus on GRC and IAM, I translate security frameworks into practical solutions through technical projects and automation. Currently pursuing a B.S. in Information Security with a minor in Business Administration at **Shawnee State University**.
 
 ## Certifications
 
@@ -31,7 +31,7 @@ Information security student at **Shawnee State University**, pursuing a B.S. in
 
 ## Languages & Development
 
-<img src="assets/arcade-development.svg" width="100%" alt="Programming languages: PowerShell, Python, TypeScript, JavaScript and SQL. Development tools: Node.js, Next.js, Git and GitHub, PostgreSQL and Supabase." />
+<img src="assets/arcade-development-logos.svg" width="100%" alt="Programming languages: PowerShell, Python, TypeScript, JavaScript and SQL. Development tools: Node.js, Next.js, Git and GitHub, PostgreSQL and Supabase." />
 
 ## GitHub Activity
 
