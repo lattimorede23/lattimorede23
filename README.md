@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/security-header.svg" alt="Derrick Lattimore | Information security, GRC, IAM and security automation" width="100%" /></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pacman-hero-dark.svg"><img src="assets/pacman-hero-light.svg" alt="Derrick Lattimore | Information security, GRC and IAM | Animated arcade contribution maze generated from public GitHub activity" width="100%" /></picture></p>
 
 <p align="center"><img src="assets/terminal-intro.svg" alt="Building secure identities, assessing risk and automating controls" width="100%" /></p>
 
@@ -34,12 +34,6 @@ Information security student at **Shawnee State University**, pursuing a B.S. in
 
 <img src="assets/development-stack.svg" width="100%" alt="Programming languages: PowerShell, Python, TypeScript, JavaScript and SQL. Development tools: Node.js, Next.js, Git and GitHub, PostgreSQL and Supabase." />
 
-## Contribution Activity
-
-<img src="assets/pacman-contribution-graph.svg" width="100%" alt="Pac-Man arcade contribution graph generated from Derrick Lattimore’s public GitHub contributions" />
-
-*Generated from my public GitHub contributions using [abozanona/pacman-contribution-graph](https://github.com/abozanona/pacman-contribution-graph). Preview snapshot; [live GitHub activity](https://github.com/lattimorede23).*
-
 ## Connect
 
 Interested in IAM, GRC, federal cybersecurity and defense contracting. Open to internship and early career opportunities.
@@ -47,3 +41,5 @@ Interested in IAM, GRC, federal cybersecurity and defense contracting. Open to i
 [Connect on LinkedIn](https://www.linkedin.com/in/lattimorede)
 
 *Projects are independent lab and simulated assessment exercises, not production systems or actual authorizations.*
+
+*Arcade header generated with the Pacman template by [README Templates](https://github.com/Dr-At0mic/README-Templates), using my public contribution activity as of December 23, 2026. Preview snapshot; [live activity](https://github.com/lattimorede23).*
