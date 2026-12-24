@@ -45,4 +45,4 @@ Interested in IAM, GRC, federal cybersecurity and defense contracting. Open to i
 
 *Projects are independent lab and simulated assessment exercises, not production systems or actual authorizations.*
 
-*Arcade header generated with the Pacman template by [README Templates](https://github.com/Dr-At0mic/README-Templates), using my public contribution activity as of December 24, 2026. Updated daily; [live activity](https://github.com/lattimorede23).*
+*Arcade header powered by [README Templates](https://github.com/Dr-At0mic/README-Templates).*
