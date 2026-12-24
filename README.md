@@ -5,7 +5,7 @@
   <a href="https://www.linkedin.com/in/lattimorede">LinkedIn</a> · <a href="#selected-projects">Projects</a> · <a href="#technical-toolkit">Technical Toolkit</a> · <a href="#languages--development">Development</a>
 </p>
 
-My interests lie at the intersection of security, technology, and business. With a focus on GRC and IAM, I translate security frameworks into practical solutions through technical projects and automation. Currently pursuing a B.S. in Information Security with a minor in Business Administration at **Shawnee State University**.
+My interests lie at the intersection of security, technology, and business. With a focus on GRC and IAM, I translate security frameworks into practical solutions through technical projects and automation. Currently pursuing a B.S. in Information Security with a minor in Business Administration at Shawnee State University.
 
 ## Certifications
 
