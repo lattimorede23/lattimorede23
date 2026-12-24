@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/pacman-hero-pixel.svg" alt="Derrick Lattimore | Information security, GRC and IAM | Animated arcade contribution maze generated from public GitHub activity" width="100%" /></p>
+<p align="center"><img src="assets/pacman-hero-clean.svg" alt="Derrick Lattimore | Information security, GRC and IAM | Animated arcade contribution maze generated from public GitHub activity" width="100%" /></p>
 
 
 <p align="center">
