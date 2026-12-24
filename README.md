@@ -41,7 +41,7 @@ My interests lie at the intersection of security, technology, and business. With
 
 Interested in IAM, GRC, federal cybersecurity and defense contracting. Open to internship and early career opportunities.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/lattimorede)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/lattimorede)
 
 *Projects are independent lab and simulated assessment exercises, not production systems or actual authorizations.*
 
